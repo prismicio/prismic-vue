@@ -60,16 +60,16 @@
 		"esm-env": "^1.2.2"
 	},
 	"devDependencies": {
-		"@playwright/test": "^1.65.1",
+		"@playwright/test": "^1.65.2",
 		"@prismicio/client": "^7.23.1",
 		"@types/node": "^26.6.11",
 		"@vitejs/plugin-vue": "^6.0.11",
 		"oxfmt": "0.81.0",
 		"oxlint": "1.96.0",
-		"tsdown": "^0.23.7",
+		"tsdown": "^0.23.8",
 		"typescript": "^6.0.3",
-		"vite": "^8.4.0",
-		"vue": "^3.5.46",
+		"vite": "^8.4.1",
+		"vue": "^3.5.47",
 		"vue-tsc": "^3.3.14"
 	},
 	"peerDependencies": {
