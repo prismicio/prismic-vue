@@ -8,13 +8,13 @@
 		"preview": "vite preview --port=4322 --strictPort"
 	},
 	"dependencies": {
-		"@prismicio/client": "^7.23.1",
+		"@prismicio/client": "^7.23.2",
 		"@prismicio/vue": "*",
 		"vue": "^3.5.47",
 		"vue-router": "^5.7.1"
 	},
 	"devDependencies": {
 		"@vitejs/plugin-vue": "6.1.0",
-		"vite": "^8.4.2"
+		"vite": "^8.4.3"
 	}
 }
