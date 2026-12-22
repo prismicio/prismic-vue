@@ -10,11 +10,11 @@
 	"dependencies": {
 		"@prismicio/client": "^7.24.0",
 		"@prismicio/vue": "*",
-		"vue": "^3.5.47",
-		"vue-router": "^5.7.5"
+		"vue": "^3.5.48",
+		"vue-router": "^5.7.6"
 	},
 	"devDependencies": {
-		"@vitejs/plugin-vue": "6.1.0",
+		"@vitejs/plugin-vue": "6.1.2",
 		"vite": "^8.4.4"
 	}
 }
