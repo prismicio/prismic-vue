@@ -70,7 +70,7 @@
 		"typescript": "^6.0.3",
 		"vite": "^8.4.4",
 		"vue": "^3.5.48",
-		"vue-tsc": "^3.4.3"
+		"vue-tsc": "^3.4.4"
 	},
 	"peerDependencies": {
 		"@prismicio/client": "^7",
